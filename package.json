@@ -108,7 +108,7 @@
     "@types/supertest": "^7.0.0",
     "@types/uuid": "^11.0.0",
     "husky": "^9.1.7",
-    "prisma": "^7.0.0",
+    "prisma": "^8.0.0",
     "supertest": "^7.1.0",
     "typescript": "^7.0.0"
   }
