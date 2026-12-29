@@ -75,7 +75,7 @@
     "js-yaml": "^5.0.0",
     "lodash": "^4.17.21",
     "mjml": "^5.0.0",
-    "mongodb": "^7.0.0",
+    "mongodb": "^8.0.0",
     "nestjs-i18n": "^10.5.1",
     "nodemailer": "^11.0.0",
     "passport": "^0.7.0",
